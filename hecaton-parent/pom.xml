@@ -451,7 +451,7 @@
             <dependency>
                 <groupId>org.xerial.snappy</groupId>
                 <artifactId>snappy-java</artifactId>
-                <version>1.1.10.8</version>
+                <version>1.1.10.12</version>
             </dependency>
             <dependency>
                 <groupId>com.microsoft.sqlserver</groupId>
@@ -564,8 +564,20 @@
               Fixed versions of transitive dependencies with known CVEs (OSV-Scanner on the release SBOM):
               aircompressor via parquet; commons-configuration2 via hadoop-client; httpclient5,
               httpcore5, json-path and json-smart via calcite-core; plexus-utils via maven-shade-plugin
-              (hecaton-build-utils); micrometer-core via OpenRewrite (hecaton-migrate-rewrite)
+              (hecaton-build-utils); micrometer-core via OpenRewrite (hecaton-migrate-rewrite); guava
+              (guava-bom 33.5.0 imported by a BOM; CVE-2026-102554); org.json via everit-json-schema,
+              shaded into hecaton (CVE-2026-59171)
             -->
+            <dependency>
+                <groupId>com.google.guava</groupId>
+                <artifactId>guava</artifactId>
+                <version>33.8.0-jre</version>
+            </dependency>
+            <dependency>
+                <groupId>org.json</groupId>
+                <artifactId>json</artifactId>
+                <version>20260814</version>
+            </dependency>
             <dependency>
                 <groupId>io.airlift</groupId>
                 <artifactId>aircompressor</artifactId>
